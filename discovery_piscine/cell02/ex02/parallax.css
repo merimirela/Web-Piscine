@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: black;
+}
+
+section {
+    min-height: 100dvh;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.message {
+    color: #ffffff;
+    font-size: 60px;
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.596);
+}
+
+.image_one {
+    background-image: url("https://media.licdn.com/dms/image/v2/D4D22AQGzl1CUwMFJGg/feedshare-shrink_800/B4DZpzSHN8IMAg-/0/1762870721797?e=2147483647&v=beta&t=w9fB1lPPxD9yIKon9RDQsvx6Ernit7JwTDp2I8M0clw");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.image_two {
+    background-image: url(https://media.licdn.com/dms/image/v2/D4D22AQHwF5vAp3dS8w/feedshare-shrink_800/B4DZfV9_YqGUAk-/0/1751641489685?e=2147483647&v=beta&t=KMOKTnE8Sopx_eWUrtJadTe2Pd0A7Axv_0fgzani_ko);
+    background-size: cover;
+    background-attachment: fixed;
+}
+
